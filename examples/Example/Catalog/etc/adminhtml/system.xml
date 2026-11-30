@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<config>
+  <system>
+    <section id="example_catalog" showInDefault="1" showInWebsite="1" showInStore="1">
+      <group id="sync" showInDefault="1" showInWebsite="1" showInStore="0">
+        <field id="enabled" showInDefault="1" showInWebsite="1" showInStore="1">
+          <label>Enable catalog sync</label>
+          <config_path>example_catalog/import/enabled</config_path>
+        </field>
+      </group>
+    </section>
+  </system>
+</config>

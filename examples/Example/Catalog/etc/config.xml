@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<config>
+  <default>
+    <example_catalog>
+      <import>
+        <enabled>0</enabled>
+      </import>
+    </example_catalog>
+  </default>
+</config>
